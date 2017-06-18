@@ -1,4 +1,4 @@
-* **Aadvark (1.x)**
+* **Aadvark (1.x)** ![Aadvark_img](https://kidssearch.com/picsearch/images/aardvark-pic-1024x768-a8961cb.png)
  - 1.1 Anny [30.07.2017]
  - 1.2 Barbara [15.09.2017]
  - 1.3 Conny [30.10.2017]
